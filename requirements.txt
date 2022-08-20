@@ -1,4 +1,4 @@
 nibabel>=3.0.1
 scikit-image>=0.14.2
-tensorflow-macos>=2.9.2; platform_system == "darwin" and python_version >= "3.8";
-tensorflow-cpu>=2.2.0; platform_system != "darwin" and python_version >= "3.6";
+tensorflow-macos>=2.9.2; platform_system == "darwin" and python_version >= "3.8"
+tensorflow-cpu>=2.2.0; platform_system != "darwin" and python_version >= "3.6"
